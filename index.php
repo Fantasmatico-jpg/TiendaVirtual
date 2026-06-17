@@ -15,37 +15,15 @@
 
 <body>
 
-<header>
-
-    <div class="logo">
-        <h1>Tienda Virtual</h1>
-    </div>
-
-    <nav>
-
-        <ul>
-
-            <li><a href="#">Inicio</a></li>
-
-            <li><a href="#">Productos</a></li>
-
-            <li><a href="login.php">Iniciar sesión</a></li>
-
-            <li><a href="registro.php">Registrarse</a></li>
-
-        </ul>
-
-    </nav>
-
-</header>
+<?php include 'includes/header.php'; ?>
 
 <section class="banner">
 
-    <h2>Compra fácil, rápido y seguro</h2>
+    <h2>Bienvenido a nuestra tienda</h2>
 
-    <p>Encuentra los mejores productos al mejor precio.</p>
+    <p>Compra de forma rápida y segura.</p>
 
-    <a href="tienda.php" class="btn">Ver productos</a>
+    <a href="tienda.php" class="btn">Ver Productos</a>
 
 </section>
 
@@ -57,6 +35,8 @@
 
         <div class="card">
 
+            <img src="https://via.placeholder.com/200" alt="Producto">
+
             <h3>Audífonos Gamer</h3>
 
             <p>$35.00</p>
@@ -67,15 +47,19 @@
 
         <div class="card">
 
+            <img src="https://via.placeholder.com/200" alt="Producto">
+
             <h3>Teclado Mecánico</h3>
 
-            <p>$60.00</p>
+            <p>$65.00</p>
 
             <button>Comprar</button>
 
         </div>
 
         <div class="card">
+
+            <img src="https://via.placeholder.com/200" alt="Producto">
 
             <h3>Mouse RGB</h3>
 
@@ -89,11 +73,7 @@
 
 </section>
 
-<footer>
-
-    <p>© 2026 Tienda Virtual - Todos los derechos reservados.</p>
-
-</footer>
+<?php include 'includes/footer.php'; ?>
 
 </body>
 
